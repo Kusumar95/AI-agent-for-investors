@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "concave": {
+      "command": "npx",
+      "args": [
+        "concave",
+        "mcp"
+      ]
+    }
+  }
+}
